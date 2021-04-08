@@ -6,7 +6,7 @@
 ## How to enable conditional ipsec/ike debug
 
 ```
-debug crypto condition peer ipv4 18.224.78.10
+debug crypto condition peer ipv4 x.x.x.x
 debug crypto ikev2
 debug crypto ikev2 error
 debug crypto ipsec
